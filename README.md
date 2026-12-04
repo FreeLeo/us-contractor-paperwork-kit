@@ -56,7 +56,7 @@ The #1 pricing mistake made by solo operators is multiplying total job cost by `
 
 ## 3. Free No-Login Browser Tools & Trade Templates
 
-Maintained alongside **[SignMyQuote](https://signmyquote.com)** (offline-first 30-second bilingual voice & photo estimate, Change Order, and mobile E-Sign app for solo contractors):
+Maintained alongside **[SignMyQuote](https://signmyquote.com)** ([Download Free on the iOS App Store](https://apps.apple.com/us/app/signmyquote-contractor-bids/id6842250861) — offline-first 30-second bilingual voice & photo estimate, Change Order, and mobile E-Sign app for solo contractors):
 
 - **Paperwork Generators (Zero Login / Zero Watermark)**:
   - [Free Construction Change Order Generator (PDF + Mobile E-Sign)](https://signmyquote.com/tools/change-order-generator)
